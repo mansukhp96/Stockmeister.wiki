@@ -33,11 +33,13 @@ Details/ Results – On clicking on the search results, you are routed to “/se
 
 Home Page
 
-Trending Stocks
-General Strategy – Our approach to fully develop this application is to tackle one component at a time. Once a component is completely built, we move to the next component and so on. We test if components work with one another and finally test the end to end flow of each workflow. We have divided the responsibilities amongst us based on our expertise and experience to expedite the development and also follow the best practises at each phase.
-
 Top 100 Cryptocurrencies
-Technical Overview – StockMeister is a full-stack MERN app. The frontend is built on multiple functional react components that are reusable. We are using hooks and redux to main state in the application.
+The second carousel on the home page has the top 100 crypto coins. The same carousel and card component reused with a different API. The carousel is fully responsive and scrollable. This makes use of the coingecko API - “markets?order=market_cap_desc&per_page=100”
+Examples:
+
+
+Trending Stocks
+The first carousel on the home page has trending stock cards that are autoanimating. Each card is a component passed a map to the react carousel. This uses Yahoo Finance API. The particular endpoint “market/get-trending-tickers” gives trending stocks for today. Each card has 3 attributes - current price, 24hr price change percentage and the symbol.
 
 News Page (In Progress)
 
